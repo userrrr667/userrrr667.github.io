@@ -284,7 +284,10 @@ section::before{content:"";position:absolute;top:0;left:5vw;right:5vw;height:1px
 .cv-note[hidden]{display:none}
 .cv-img{display:block;width:100%;height:auto;background:#fff}
 .cv-img[hidden],.cv-pages[hidden]{display:none}
+.cv-pages{position:relative}
 .cv-pages .cv-img+.cv-img{border-top:6px solid var(--surface)}
+.pdf-link{position:absolute;display:block;border-radius:3px;transition:background .2s}
+.pdf-link:hover{background:rgba(250,204,21,.28)}
 .cv-pages.cont{background:#fff}
 .cv-pages.cont .cv-img+.cv-img{border-top:0}
 html.modal-open{overflow:hidden}
@@ -581,12 +584,12 @@ footer a:hover .ico{transform:translateY(-3px)}
         <div class="p-links"><a class="p-link" href="tp/TP_Spanning_Tree.pdf" data-pdf="tp/TP_Spanning_Tree.pdf" data-pages="9" data-cont data-title="Spanning Tree Protocol (PVST)" target="_blank" rel="noopener">Voir le TP <svg class="ico"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="project spot th-systemes" data-theme="systemes" data-comps="B1.1 B2.2 B2.3 B3.3">
-        <div class="p-head"><span class="p-theme"><i></i>Systèmes</span><span class="badge wip">En cours</span></div>
+        <div class="p-head"><span class="p-theme"><i></i>Systèmes</span></div>
         <h3>Mises à jour Windows avec WAPT</h3>
         <p class="p-desc">Serveur WAPT sous Debian, agent sur les postes Windows, paquet de mises à jour basé sur PSWindowsUpdate, déploiement, planification et comparaison avec Patch Manager Plus.</p>
         <div class="tags"><span class="tag">WAPT</span><span class="tag">Debian</span><span class="tag">PowerShell</span><span class="tag">Windows 10/11</span></div>
         <div class="codes"><span class="code">B1.1</span><span class="code">B2.2</span><span class="code">B2.3</span><span class="code">B3.3</span></div>
-        <div class="p-links"><a class="p-link" href="tp/TP_WAPT.pdf" data-pdf="tp/TP_WAPT.pdf" data-pages="12" data-cont data-title="Mises à jour Windows avec WAPT" target="_blank" rel="noopener">Voir le TP <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+        <div class="p-links"><a class="p-link" href="tp/TP_WAPT.pdf" data-pdf="tp/TP_WAPT.pdf" data-pages="12" data-cont data-links="[[12.334,1.309,17.242,0.134,8.607,&quot;Contexte et objectifs&quot;],[12.334,1.531,12.46,0.134,10.187,&quot;Environnement&quot;],[12.334,1.754,31.59,0.134,11.582,&quot;I) WAPT Community (Martin Cuvellier)&quot;],[15.354,1.984,17.997,0.134,11.946,&quot;Présentation de l&#x27;outil&quot;],[15.354,2.206,67.836,0.134,14.869,&quot;I.1 Installation du serveur WAPT (Debian), interface d&#x27;administration et dépôt local&quot;],[18.375,2.429,13.718,0.134,15.381,&quot;a) Nom et IP fixe&quot;],[18.375,2.652,10.068,0.134,18.979,&quot;b) Prérequis&quot;],[18.375,2.874,12.711,0.134,19.833,&quot;c) Dépôt WAPT&quot;],[18.375,3.104,20.64,0.134,21.325,&quot;d) Installation du serveur&quot;],[18.375,3.327,17.62,0.134,22.979,&quot;e) Post-configuration&quot;],[18.375,3.549,11.201,0.134,26.341,&quot;f) Vérification&quot;],[15.354,3.772,68.214,0.134,29.546,&quot;I.2 Installation de l&#x27;agent WAPT sur le client Windows et vérification agent/serveur&quot;],[18.375,3.995,25.549,0.134,30.058,&quot;a) Nom du serveur sur le client&quot;],[18.375,4.217,22.654,0.134,33.62,&quot;b) Installation de la console&quot;],[18.375,4.447,25.045,0.134,37.294,&quot;c) Configuration de la console&quot;],[18.375,4.67,11.705,0.134,48.353,&quot;d) Vérification&quot;],[15.354,4.892,67.207,0.134,49.903,&quot;I.3 Création du paquet de mise à jour Windows ( setup.py + PSWindowsUpdate)&quot;],[18.375,5.115,12.208,0.134,50.415,&quot;a) Test manuel&quot;],[18.375,5.345,17.746,0.134,52.27,&quot;b) Fichiers du paquet&quot;],[18.375,5.568,15.606,0.134,58.043,&quot;c) Envoi du paquet&quot;],[15.354,5.79,39.896,0.134,60.091,&quot;I.4 Import du paquet et déploiement sur le client&quot;],[18.375,6.013,19.759,0.134,60.425,&quot;a) Paquet dans le dépôt&quot;],[18.375,6.235,12.711,0.134,62.927,&quot;b) Déploiement&quot;],[15.354,6.465,57.39,0.134,67.238,&quot;I.5 Vérification du déploiement, logs, planification et second scénario&quot;],[18.375,6.688,17.62,0.134,67.749,&quot;a) Vérification et logs&quot;],[18.375,6.911,12.46,0.134,71.535,&quot;b) Planification&quot;],[18.375,7.222,16.991,0.134,77.193,&quot;c) Groupe de postes&quot;],[18.375,7.445,16.739,0.134,82.27,&quot;d) Scénario d&#x27;échec&quot;],[15.354,7.667,16.235,0.134,88.435,&quot;Avantages / Limites&quot;],[12.334,7.897,9.313,0.134,91.849,&quot;Conclusion&quot;],[12.334,8.12,27.185,0.134,93.436,&quot;Annexe : mémo des commandes&quot;]]" data-title="Mises à jour Windows avec WAPT" target="_blank" rel="noopener">Voir le TP <svg class="ico"><use href="#i-arrow"/></svg></a></div>
       </article>
       <article class="project spot th-sauvegarde" data-theme="sauvegarde" data-comps="B1.5 B2.2 B3.3 B3.4">
         <div class="p-head"><span class="p-theme"><i></i>Sauvegarde</span></div>
@@ -946,6 +949,20 @@ footer a:hover .ico{transform:translateY(-3px)}
       p.alt = `${a.dataset.title}, page ${i} sur ${n}`;
       p.src = dir + String(i).padStart(2, "0") + ".webp";
       pages.appendChild(p);
+    }
+    if (a.dataset.links) { // liens cliquables (sommaire) posés sur les images
+      JSON.parse(a.dataset.links).forEach(([l, t, w, h, g, label]) => {
+        const k = document.createElement("a");
+        k.className = "pdf-link"; k.href = "#"; k.title = label; k.setAttribute("aria-label", "Aller à : " + label);
+        k.style.cssText = `left:${l}%;top:${t}%;width:${w}%;height:${h}%`;
+        k.addEventListener("click", e => {
+          e.preventDefault();
+          const bar = modal.querySelector(".cv-bar");
+          const y = modal.scrollTop + pages.getBoundingClientRect().top - modal.getBoundingClientRect().top + g / 100 * pages.offsetHeight - bar.offsetHeight - 8;
+          modal.scrollTo({ top: y, behavior: motion ? "smooth" : "auto" });
+        });
+        pages.appendChild(k);
+      });
     }
     pages.classList.toggle("cont", "cont" in a.dataset);
     pages.hidden = false;
