@@ -247,6 +247,14 @@ section::before{content:"";position:absolute;top:0;left:5vw;right:5vw;height:1px
 @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
 .empty{padding:1.4rem;border:1px dashed var(--border-2);border-radius:10px;font-family:var(--mono);font-size:.85rem;color:var(--muted)}
 
+/* Veille */
+.v-link{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;max-width:760px;padding:1.5rem 1.7rem;border:1px solid var(--border);border-radius:12px;background:var(--surface);text-decoration:none;transition:transform .4s var(--ease),border-color .3s}
+.v-link:hover{transform:translateY(-4px);border-color:rgba(250,204,21,.45)}
+.v-link .v-title{font-family:var(--mono);font-weight:700;font-size:1.15rem}
+.v-go{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--mono);font-size:.74rem;text-transform:uppercase;color:var(--accent)}
+.v-go .ico{transition:transform .35s var(--ease)}
+.v-link:hover .v-go .ico{transform:translateX(4px)}
+
 /* Contact */
 .contact-term{max-width:860px;margin:0 auto}
 .contact-term .term-body{padding:2.6rem 2rem 2.8rem;text-align:center}
@@ -340,6 +348,7 @@ footer a:hover .ico{transform:translateY(-3px)}
       <li><a href="#parcours">Parcours</a></li>
       <li><a href="#competences">Compétences</a></li>
       <li><a href="#projets">Projets</a></li>
+      <li><a href="#veille">Veille</a></li>
       <li><a href="#contact">Contact</a></li>
       <li class="nav-ind" aria-hidden="true"></li>
     </ul>
@@ -616,11 +625,23 @@ footer a:hover .ico{transform:translateY(-3px)}
   </div>
 </section>
 
+<!-- VEILLE TECHNOLOGIQUE -->
+<section id="veille" class="alt">
+  <div class="inner">
+    <p class="label" data-reveal><span class="num">05</span>Veille</p>
+    <h2 class="title" data-reveal>Veille technologique</h2>
+    <a class="v-link spot" href="https://www.solutions-numeriques.com/ram-lia-met-le-marche-mondial-de-la-memoire-sous-tension/" target="_blank" rel="noopener" data-reveal>
+      <span class="v-title">Le prix de la RAM qui explose</span>
+      <span class="v-go">Lire l'article <svg class="ico"><use href="#i-external"/></svg></span>
+    </a>
+  </div>
+</section>
+
 <!-- CONTACT -->
-<section id="contact" class="alt">
+<section id="contact">
   <div class="term contact-term" data-reveal>
         <div class="term-body">
-      <p class="label"><span class="num">05</span>Contact</p>
+      <p class="label"><span class="num">06</span>Contact</p>
       <h2 class="title">Me contacter</h2>
       <p>Basé à Cambrai (59). Pour une question sur un de mes projets, vous pouvez me joindre ici.</p>
       <div class="contact-links" data-stagger>
