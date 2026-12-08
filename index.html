@@ -250,6 +250,7 @@ section::before{content:"";position:absolute;top:0;left:5vw;right:5vw;height:1px
 /* Veille */
 .v-link{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;max-width:760px;padding:1.5rem 1.7rem;border:1px solid var(--border);border-radius:12px;background:var(--surface);text-decoration:none;transition:transform .4s var(--ease),border-color .3s}
 .v-link:hover{transform:translateY(-4px);border-color:rgba(250,204,21,.45)}
+.v-link+.v-link{margin-top:1rem}
 .v-link .v-title{font-family:var(--mono);font-weight:700;font-size:1.15rem}
 .v-go{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--mono);font-size:.74rem;text-transform:uppercase;color:var(--accent)}
 .v-go .ico{transition:transform .35s var(--ease)}
@@ -635,6 +636,10 @@ footer a:hover .ico{transform:translateY(-3px)}
     <h2 class="title" data-reveal>Veille technologique</h2>
     <a class="v-link spot" href="https://www.solutions-numeriques.com/ram-lia-met-le-marche-mondial-de-la-memoire-sous-tension/" target="_blank" rel="noopener" data-reveal>
       <span class="v-title">Le prix de la RAM qui explose</span>
+      <span class="v-go">Lire l'article <svg class="ico"><use href="#i-external"/></svg></span>
+    </a>
+    <a class="v-link spot" href="https://www.it-connect.fr/frigos-supermarches-france-impute-iran-cgri-shahid-kaveh/" target="_blank" rel="noopener" data-reveal>
+      <span class="v-title">Cyberattaque contre les frigos de 700 supermarchés</span>
       <span class="v-go">Lire l'article <svg class="ico"><use href="#i-external"/></svg></span>
     </a>
   </div>
